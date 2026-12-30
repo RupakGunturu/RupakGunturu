@@ -40,6 +40,20 @@
 <br>
 <br>
 
+<h3><code>rupak@github ~ $ ./projects.sh</code></h3>
+
+<table>
+<tr><th>Project</th><th>Focus</th></tr>
+<tr><td><a href="https://github.com/RupakGunturu/devspace">DevSpace</a></td><td>Developer learning, tools and content management</td></tr>
+<tr><td><a href="https://github.com/RupakGunturu/aura-connect">Aura Connect</a></td><td>Real-time messaging and calling</td></tr>
+<tr><td><a href="https://github.com/RupakGunturu/MyPortfolio">DevDesk</a></td><td>Full-stack portfolio builder</td></tr>
+<tr><td><a href="https://github.com/RupakGunturu/minimi-chat-agent">Minimi</a></td><td>Time-aware AI chat and evidence verification</td></tr>
+<tr><td><a href="https://github.com/RupakGunturu/Hired-Or-Bust-Java">Hired or Bust — Java</a></td><td>Daily Java and DSA practice</td></tr>
+</table>
+
+<br>
+<br>
+
 <h3><code>rupak@github ~ $ python snake.py</code></h3>
 
 <picture>
